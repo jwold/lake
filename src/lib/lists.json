@@ -1,0 +1,83 @@
+{
+  "lists": [
+    {
+      "id": "joshua-favorites",
+      "curatorName": "Joshua",
+      "description": "My personal collection of technology, design, and culture feeds that I read every day",
+      "createdAt": "2026-01-15",
+      "featured": true,
+      "feeds": [
+        {"title": "Daring Fireball", "author": "John Gruber", "url": "https://daringfireball.net", "feedUrl": "https://daringfireball.net/feeds/main", "description": "Apple, design, and technology commentary", "category": "Technology"},
+        {"title": "Coding Horror", "author": "Jeff Atwood", "url": "https://blog.codinghorror.com", "feedUrl": "https://blog.codinghorror.com/rss/", "description": "Programming, human factors, and the zen of software development", "category": "Technology"},
+        {"title": "CSS-Tricks", "author": "Chris Coyier", "url": "https://css-tricks.com", "feedUrl": "https://css-tricks.com/feed/", "description": "Web design, development, and CSS tutorials", "category": "Technology"},
+        {"title": "A List Apart", "author": "Various", "url": "https://alistapart.com", "feedUrl": "https://alistapart.com/main/feed/", "description": "For people who make websites", "category": "Technology"},
+        {"title": "Smashing Magazine", "author": "Various", "url": "https://smashingmagazine.com", "feedUrl": "https://www.smashingmagazine.com/feed/", "description": "Web design and development resources", "category": "Technology"},
+        {"title": "The Marginalian", "author": "Maria Popova", "url": "https://themarginalian.org", "feedUrl": "https://www.themarginalian.org/feed/", "description": "Literature, philosophy, art, and more", "category": "Culture"},
+        {"title": "Austin Kleon", "author": "Austin Kleon", "url": "https://austinkleon.com", "feedUrl": "https://austinkleon.com/feed/", "description": "Creativity, writing, and art", "category": "Writing & Creativity"},
+        {"title": "Seth Godin", "author": "Seth Godin", "url": "https://seths.blog", "feedUrl": "https://seths.blog/feed/", "description": "Marketing, creativity, and making a difference", "category": "Writing & Creativity"},
+        {"title": "Wait But Why", "author": "Tim Urban", "url": "https://waitbutwhy.com", "feedUrl": "https://waitbutwhy.com/feed", "description": "Long-form posts about everything", "category": "Writing & Creativity"},
+        {"title": "Farnam Street", "author": "Shane Parrish", "url": "https://fs.blog", "feedUrl": "https://fs.blog/feed/", "description": "Mental models and better thinking", "category": "Culture"},
+        {"title": "The Atlantic", "author": "Various", "url": "https://theatlantic.com", "feedUrl": "https://www.theatlantic.com/feed/all/", "description": "Politics, culture, and ideas", "category": "Culture"},
+        {"title": "Aeon", "author": "Various", "url": "https://aeon.co", "feedUrl": "https://aeon.co/feed.rss", "description": "Ideas and culture", "category": "Culture"}
+      ]
+    },
+    {
+      "id": "sarah-apple-news",
+      "curatorName": "Sarah",
+      "description": "Everything Apple: news, rumors, and in-depth analysis",
+      "createdAt": "2026-01-14",
+      "featured": true,
+      "feeds": [
+        {"title": "Daring Fireball", "author": "John Gruber", "url": "https://daringfireball.net", "feedUrl": "https://daringfireball.net/feeds/main", "description": "Apple, design, and technology commentary", "category": "Technology"},
+        {"title": "MacStories", "author": "Federico Viticci", "url": "https://macstories.net", "feedUrl": "https://www.macstories.net/feed/", "description": "Apple news and app reviews", "category": "Technology"},
+        {"title": "Six Colors", "author": "Jason Snell", "url": "https://sixcolors.com", "feedUrl": "https://sixcolors.com/feed.json", "description": "Tech with an Apple focus", "category": "Technology"},
+        {"title": "9to5Mac", "author": "Various", "url": "https://9to5mac.com", "feedUrl": "https://9to5mac.com/feed/", "description": "Apple news and rumors", "category": "Technology"}
+      ]
+    },
+    {
+      "id": "marcus-world-news",
+      "curatorName": "Marcus",
+      "description": "International news from trusted sources around the globe",
+      "createdAt": "2026-01-13",
+      "featured": false,
+      "feeds": [
+        {"title": "BBC World News", "author": "BBC", "url": "https://bbc.com/news/world", "feedUrl": "https://feeds.bbci.co.uk/news/world/rss.xml", "description": "International news coverage", "category": "Culture"},
+        {"title": "The Guardian World", "author": "The Guardian", "url": "https://theguardian.com/world", "feedUrl": "https://www.theguardian.com/world/rss", "description": "Global news and analysis", "category": "Culture"},
+        {"title": "New York Times World", "author": "New York Times", "url": "https://nytimes.com/section/world", "feedUrl": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml", "description": "World news from the Times", "category": "Culture"}
+      ]
+    },
+    {
+      "id": "alex-dnd",
+      "curatorName": "Alex",
+      "description": "RPG news, tips, and community content for D&D enthusiasts",
+      "createdAt": "2026-01-12",
+      "featured": false,
+      "feeds": [
+        {"title": "Wizards of the Coast", "author": "Wizards", "url": "https://dnd.wizards.com", "feedUrl": "https://dnd.wizards.com/rss.xml", "description": "Official D&D news and updates", "category": "Culture"}
+      ]
+    },
+    {
+      "id": "priya-essays",
+      "curatorName": "Priya",
+      "description": "Thoughtful essays and long-form content from independent thinkers",
+      "createdAt": "2026-01-11",
+      "featured": true,
+      "feeds": [
+        {"title": "Wait But Why", "author": "Tim Urban", "url": "https://waitbutwhy.com", "feedUrl": "https://waitbutwhy.com/feed", "description": "Long-form posts about everything", "category": "Writing & Creativity"},
+        {"title": "Farnam Street", "author": "Shane Parrish", "url": "https://fs.blog", "feedUrl": "https://fs.blog/feed/", "description": "Mental models and better thinking", "category": "Culture"},
+        {"title": "Seth Godin", "author": "Seth Godin", "url": "https://seths.blog", "feedUrl": "https://seths.blog/feed/", "description": "Marketing, creativity, and making a difference", "category": "Writing & Creativity"}
+      ]
+    },
+    {
+      "id": "david-ai-research",
+      "curatorName": "David",
+      "description": "Latest developments and insights in artificial intelligence and machine learning",
+      "createdAt": "2026-01-10",
+      "featured": false,
+      "feeds": [
+        {"title": "OpenAI Blog", "author": "OpenAI", "url": "https://openai.com/blog", "feedUrl": "https://openai.com/blog/rss/", "description": "AI research and updates", "category": "Technology"},
+        {"title": "Anthropic", "author": "Anthropic", "url": "https://anthropic.com", "feedUrl": "https://www.anthropic.com/rss.xml", "description": "AI safety and research", "category": "Technology"}
+      ]
+    }
+  ]
+}

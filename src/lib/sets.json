@@ -1,0 +1,52 @@
+{
+	"sets": [
+		{
+			"id": "apple-news",
+			"name": "Apple News & Rumours",
+			"description": "Stay up-to-date with the latest Apple product news, rumors, and analysis",
+			"feeds": [
+				"https://daringfireball.net/feeds/main",
+				"https://www.macstories.net/feed/",
+				"https://sixcolors.com/feed.json",
+				"https://9to5mac.com/feed/"
+			]
+		},
+		{
+			"id": "world-news",
+			"name": "World News",
+			"description": "International news from trusted sources around the globe",
+			"feeds": [
+				"https://feeds.bbci.co.uk/news/world/rss.xml",
+				"https://www.theguardian.com/world/rss",
+				"https://rss.nytimes.com/services/xml/rss/nyt/World.xml"
+			]
+		},
+		{
+			"id": "dnd",
+			"name": "Dungeons & Dragons",
+			"description": "RPG news, tips, and community content for D&D enthusiasts",
+			"feeds": [
+				"https://dnd.wizards.com/rss.xml"
+			]
+		},
+		{
+			"id": "essays",
+			"name": "Essays & Long-Form Writing",
+			"description": "Thoughtful essays and long-form content from independent thinkers",
+			"feeds": [
+				"https://waitbutwhy.com/feed",
+				"https://fs.blog/feed/",
+				"https://seths.blog/feed/"
+			]
+		},
+		{
+			"id": "ai-research",
+			"name": "AI Research",
+			"description": "Latest developments and insights in artificial intelligence and machine learning",
+			"feeds": [
+				"https://openai.com/blog/rss/",
+				"https://www.anthropic.com/rss.xml"
+			]
+		}
+	]
+}

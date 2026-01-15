@@ -1,0 +1,167 @@
+{
+  "global": {
+    "color": {
+      "bg": {
+        "primary": { "value": "#000000", "type": "color" },
+        "alt": { "value": "#0A0A0A", "type": "color" },
+        "warm": { "value": "#171717", "type": "color" },
+        "card": { "value": "#262626", "type": "color" }
+      },
+      "text": {
+        "primary": { "value": "#F5F5F5", "type": "color" },
+        "secondary": { "value": "#A3A3A3", "type": "color" },
+        "accent": { "value": "#FFFFFF", "type": "color" }
+      },
+      "border": {
+        "default": { "value": "#262626", "type": "color" },
+        "light": { "value": "rgba(255, 255, 255, 0.06)", "type": "color" },
+        "focus": { "value": "#FFFFFF", "type": "color" }
+      }
+    },
+    "font": {
+      "family": {
+        "primary": { "value": "Inter", "type": "fontFamily" }
+      },
+      "weight": {
+        "regular": { "value": 400, "type": "fontWeight" },
+        "medium": { "value": 500, "type": "fontWeight" },
+        "semibold": { "value": 600, "type": "fontWeight" },
+        "bold": { "value": 700, "type": "fontWeight" }
+      },
+      "size": {
+        "display": { "value": 56, "type": "fontSize" },
+        "h1": { "value": 40, "type": "fontSize" },
+        "h2": { "value": 32, "type": "fontSize" },
+        "h3": { "value": 24, "type": "fontSize" },
+        "h4": { "value": 20, "type": "fontSize" },
+        "body-large": { "value": 22, "type": "fontSize" },
+        "body": { "value": 16, "type": "fontSize" },
+        "body-small": { "value": 14, "type": "fontSize" },
+        "caption": { "value": 12, "type": "fontSize" }
+      },
+      "lineHeight": {
+        "tight": { "value": 1.2, "type": "lineHeight" },
+        "normal": { "value": 1.5, "type": "lineHeight" },
+        "relaxed": { "value": 1.6, "type": "lineHeight" }
+      },
+      "letterSpacing": {
+        "tight": { "value": "-0.02em", "type": "letterSpacing" },
+        "normal": { "value": "0", "type": "letterSpacing" }
+      }
+    },
+    "spacing": {
+      "xs": { "value": 8, "type": "spacing" },
+      "sm": { "value": 16, "type": "spacing" },
+      "md": { "value": 24, "type": "spacing" },
+      "lg": { "value": 32, "type": "spacing" },
+      "xl": { "value": 48, "type": "spacing" },
+      "2xl": { "value": 64, "type": "spacing" }
+    },
+    "borderRadius": {
+      "sm": { "value": 8, "type": "borderRadius" },
+      "md": { "value": 12, "type": "borderRadius" },
+      "lg": { "value": 16, "type": "borderRadius" },
+      "full": { "value": 9999, "type": "borderRadius" }
+    },
+    "borderWidth": {
+      "default": { "value": 1, "type": "borderWidth" },
+      "thick": { "value": 2, "type": "borderWidth" }
+    },
+    "shadow": {
+      "sm": {
+        "value": {
+          "x": 0,
+          "y": 1,
+          "blur": 3,
+          "spread": 0,
+          "color": "rgba(255, 255, 255, 0.03)",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow"
+      },
+      "md": {
+        "value": {
+          "x": 0,
+          "y": 4,
+          "blur": 6,
+          "spread": -1,
+          "color": "rgba(255, 255, 255, 0.05)",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow"
+      },
+      "lg": {
+        "value": {
+          "x": 0,
+          "y": 10,
+          "blur": 30,
+          "spread": -3,
+          "color": "rgba(255, 255, 255, 0.08)",
+          "type": "dropShadow"
+        },
+        "type": "boxShadow"
+      }
+    }
+  },
+  "component": {
+    "button": {
+      "primary": {
+        "background": { "value": "{color.text.accent}", "type": "color" },
+        "text": { "value": "{color.bg.primary}", "type": "color" },
+        "padding-x": { "value": "{spacing.md}", "type": "spacing" },
+        "padding-y": { "value": "{spacing.sm}", "type": "spacing" },
+        "borderRadius": { "value": "{borderRadius.sm}", "type": "borderRadius" },
+        "fontSize": { "value": "{font.size.body-small}", "type": "fontSize" },
+        "fontWeight": { "value": "{font.weight.semibold}", "type": "fontWeight" }
+      },
+      "secondary": {
+        "background": { "value": "transparent", "type": "color" },
+        "text": { "value": "{color.text.accent}", "type": "color" },
+        "border": { "value": "{color.text.accent}", "type": "color" },
+        "padding-x": { "value": "{spacing.md}", "type": "spacing" },
+        "padding-y": { "value": "{spacing.sm}", "type": "spacing" },
+        "borderRadius": { "value": "{borderRadius.sm}", "type": "borderRadius" },
+        "fontSize": { "value": "{font.size.body-small}", "type": "fontSize" },
+        "fontWeight": { "value": "{font.weight.semibold}", "type": "fontWeight" }
+      }
+    },
+    "card": {
+      "background": { "value": "{color.bg.card}", "type": "color" },
+      "border": { "value": "{color.border.default}", "type": "color" },
+      "borderRadius": { "value": "{borderRadius.md}", "type": "borderRadius" },
+      "padding": { "value": "{spacing.md}", "type": "spacing" }
+    },
+    "input": {
+      "background": { "value": "{color.bg.alt}", "type": "color" },
+      "border": { "value": "{color.border.default}", "type": "color" },
+      "borderRadius": { "value": "{borderRadius.sm}", "type": "borderRadius" },
+      "padding-x": { "value": "{spacing.md}", "type": "spacing" },
+      "padding-y": { "value": "{spacing.sm}", "type": "spacing" },
+      "fontSize": { "value": "{font.size.body}", "type": "fontSize" }
+    },
+    "badge": {
+      "background": { "value": "{color.bg.alt}", "type": "color" },
+      "text": { "value": "{color.text.secondary}", "type": "color" },
+      "padding-x": { "value": "{spacing.sm}", "type": "spacing" },
+      "padding-y": { "value": 2, "type": "spacing" },
+      "borderRadius": { "value": "{borderRadius.full}", "type": "borderRadius" },
+      "fontSize": { "value": "{font.size.caption}", "type": "fontSize" },
+      "fontWeight": { "value": "{font.weight.semibold}", "type": "fontWeight" }
+    }
+  },
+  "layout": {
+    "container": {
+      "maxWidth": { "value": 1200, "type": "sizing" },
+      "padding": { "value": "{spacing.md}", "type": "spacing" }
+    },
+    "section": {
+      "padding-y": { "value": "{spacing.2xl}", "type": "spacing" }
+    },
+    "header": {
+      "height": { "value": 73, "type": "sizing" }
+    },
+    "sidebar": {
+      "width": { "value": 320, "type": "sizing" }
+    }
+  }
+}
